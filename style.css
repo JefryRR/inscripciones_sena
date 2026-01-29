@@ -1,0 +1,158 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap');
+
+:root {
+    --verde-sena: #39A900;
+    --naranja-sena: #FF6B00;
+    --oscuro-sena: #2F2F2F;
+    --fondo-suave: #F8F9FA;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: 'Work Sans', sans-serif;
+    position: relative;
+    overflow-x: hidden; 
+}
+
+.muñeco-fondo {
+    position: absolute;
+    width: 280px; 
+    z-index: -1;  
+    opacity: 0.7;  
+    filter: drop-shadow(0 15px 25px rgba(0,0,0,0.3));
+    pointer-events: none; 
+    transition: transform 0.3s ease;
+}
+
+.dev-pos {
+    top: 150px;
+    right: 2%;
+    transform: rotate(5deg);
+}
+
+.agro-pos {
+    top: 45%; 
+    left: 1%;
+    width: 320px;
+    transform: rotate(-8deg);
+}
+
+.chef-pos {
+    bottom: 100px;
+    right: 2%;
+    transform: rotate(3deg);
+}
+
+.header-sena {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.item-sena {
+    border: none !important;
+    border-radius: 20px !important;
+    margin-bottom: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.9) !important; /* Transparencia mela */
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    border-left: 10px solid #cbd5e0 !important;
+}
+
+.item-sena:hover {
+    transform: translateY(-5px);
+    background-color: rgba(255, 255, 255, 1) !important;
+}
+
+.item-sena:has(.accordion-button:not(.collapsed)) {
+    border-left: 10px solid var(--verde-sena) !important;
+}
+
+.accordion-button {
+    padding: 1.8rem;
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--oscuro-sena);
+    background: transparent !important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--verde-sena) !important;
+    box-shadow: none;
+}
+
+.btn-inscripcion {
+    background: linear-gradient(90deg, var(--verde-sena), #4cc300);
+    color: white;
+    font-weight: 700;
+    border-radius: 50px;
+    padding: 15px 30px;
+    border: none;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-inscripcion:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(57, 169, 0, 0.4);
+    color: white;
+}
+
+.badge-fecha {
+    background-color: #fff5f5;
+    color: #e53e3e;
+    padding: 8px 15px;
+    border-radius: 50px;
+    border: 1px solid #feb2b2;
+}
+
+
+@media (max-width: 768px) {
+    .muñeco-fondo {
+        width: 180px; 
+        opacity: 0.3;  
+    }
+    
+    .dev-pos { top: 100px; right: -30px; }
+    .agro-pos { top: 50%; left: -30px; }
+    .chef-pos { bottom: 50px; right: -30px; }
+
+    .header-sena h1 { font-size: 2rem; }
+    .accordion-button { padding: 1.2rem; font-size: 1.1rem; }
+}
+
+.footer-sena {
+    background: rgba(0, 0, 0, 0.2); 
+    backdrop-filter: blur(15px);   
+    color: white;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    z-index: 10; 
+}
+
+.footer-sena h5 {
+    color: var(--verde-sena);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-sena a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.footer-sena a:hover {
+    color: var(--verde-sena) !important;
+}
+
+
